@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FitTrack Pro - Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Lexend:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-fixed-variant": "#00497d",
+                      "surface-container-highest": "#dfe2ea",
+                      "on-background": "#181c22",
+                      "on-tertiary-fixed": "#2e1500",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb77b",
+                      "on-secondary-container": "#653900",
+                      "on-tertiary-fixed-variant": "#6d3900",
+                      "on-primary-fixed": "#001d36",
+                      "error-container": "#ffdad6",
+                      "surface-dim": "#d7dae2",
+                      "surface-tint": "#0061a4",
+                      "on-secondary-fixed": "#2c1600",
+                      "secondary-container": "#ff9800",
+                      "primary-fixed": "#d1e4ff",
+                      "surface-container-low": "#f1f3fc",
+                      "secondary": "#8b5000",
+                      "inverse-on-surface": "#eef1f9",
+                      "on-primary": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "background": "#f8f9ff",
+                      "on-secondary-fixed-variant": "#693c00",
+                      "on-tertiary-container": "#452200",
+                      "surface-container": "#ebeef6",
+                      "surface-bright": "#f8f9ff",
+                      "on-error-container": "#93000a",
+                      "outline-variant": "#bfc7d4",
+                      "secondary-fixed": "#ffdcbe",
+                      "tertiary": "#904d00",
+                      "surface-variant": "#dfe2ea",
+                      "on-error": "#ffffff",
+                      "secondary-fixed-dim": "#ffb870",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-fixed": "#ffdcc2",
+                      "inverse-primary": "#9ecaff",
+                      "on-surface": "#181c22",
+                      "on-surface-variant": "#404752",
+                      "primary-fixed-dim": "#9ecaff",
+                      "primary-container": "#2196f3",
+                      "primary": "#0061a4",
+                      "inverse-surface": "#2d3137",
+                      "tertiary-container": "#db7900",
+                      "on-primary-container": "#002c4f",
+                      "surface": "#f8f9ff",
+                      "surface-container-high": "#e5e8f0",
+                      "error": "#ba1a1a",
+                      "outline": "#707883"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "lg": "24px",
+                      "sm": "8px",
+                      "xs": "4px",
+                      "2xl": "48px",
+                      "md": "16px",
+                      "xl": "32px"
+              },
+              "fontFamily": {
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "h1": [
+                              "Lexend"
+                      ],
+                      "label-caps": [
+                              "Inter"
+                      ],
+                      "h3": [
+                              "Lexend"
+                      ],
+                      "data-display": [
+                              "Lexend"
+                      ],
+                      "h2": [
+                              "Lexend"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "h1": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "h3": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "data-display": [
+                              "48px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "-0.04em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "h2": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #2196f3;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #2196f3;
+        }
+        .toggle-checkbox:checked + .toggle-label:after {
+            transform: translateX(100%);
+            border-color: white;
+        }
+        .toggle-label:after {
+            content: "";
+            position: absolute;
+            top: 2px;
+            left: 2px;
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border-radius: 50%;
+            transition: transform 0.3s;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-lg min-h-screen pb-2xl flex flex-col items-center">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-surface shadow-sm flex justify-between items-center px-lg py-md max-w-md mx-auto">
+<button class="text-primary hover:bg-surface-container-low active:scale-95 duration-200 p-sm rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-h2 text-h2 text-primary">Settings</h1>
+<div class="w-10"></div> <!-- Placeholder for balance -->
+</header>
+<main class="w-full max-w-md mx-auto px-lg py-md flex flex-col gap-lg pb-32">
+<!-- Notifications Section -->
+<section class="bg-surface-container-lowest rounded-xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.05)] flex flex-col gap-sm border border-surface-container-low">
+<h2 class="font-h3 text-h3 text-on-surface border-b border-surface-container-high pb-sm mb-sm flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">notifications</span>
+                Notifications
+            </h2>
+<div class="flex justify-between items-center py-sm">
+<span class="font-body-lg text-on-surface">Workout Reminders</span>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 opacity-0" id="reminders_toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-surface-container-highest cursor-pointer relative" for="reminders_toggle"></label>
+</div>
+</div>
+<div class="flex justify-between items-center py-sm">
+<span class="font-body-lg text-on-surface">Goal Alerts</span>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 opacity-0" id="alerts_toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-surface-container-highest cursor-pointer relative" for="alerts_toggle"></label>
+</div>
+</div>
+</section>
+<!-- Appearance Section -->
+<section class="bg-surface-container-lowest rounded-xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.05)] flex flex-col gap-sm border border-surface-container-low">
+<h2 class="font-h3 text-h3 text-on-surface border-b border-surface-container-high pb-sm mb-sm flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">palette</span>
+                Appearance
+            </h2>
+<div class="flex justify-between items-center py-sm">
+<span class="font-body-lg text-on-surface">Dark Mode</span>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 opacity-0" id="dark_mode_toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-surface-container-highest cursor-pointer relative" for="dark_mode_toggle"></label>
+</div>
+</div>
+<div class="flex flex-col py-sm gap-xs">
+<label class="font-body-lg text-on-surface" for="theme_select">Color Theme</label>
+<select class="bg-surface-container-lowest border border-outline-variant text-on-surface text-body-md rounded-lg focus:ring-primary focus:border-primary block w-full p-sm appearance-none cursor-pointer" id="theme_select">
+<option value="system">System Default</option>
+<option selected="" value="blue">Pro Blue</option>
+<option value="green">Energy Green</option>
+<option value="orange">Intensity Orange</option>
+</select>
+</div>
+</section>
+<!-- Preferences Section -->
+<section class="bg-surface-container-lowest rounded-xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.05)] flex flex-col gap-sm border border-surface-container-low">
+<h2 class="font-h3 text-h3 text-on-surface border-b border-surface-container-high pb-sm mb-sm flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">tune</span>
+                Preferences
+            </h2>
+<div class="flex justify-between items-center py-sm">
+<span class="font-body-lg text-on-surface">Weight Unit</span>
+<div class="flex bg-surface-container rounded-lg p-1">
+<button class="px-md py-xs rounded-md bg-surface-container-lowest text-primary shadow-sm font-label-caps text-label-caps">KG</button>
+<button class="px-md py-xs rounded-md text-on-surface-variant font-label-caps text-label-caps hover:bg-surface-container-low transition-colors">LBS</button>
+</div>
+</div>
+<div class="flex justify-between items-center py-sm">
+<span class="font-body-lg text-on-surface">Distance Unit</span>
+<div class="flex bg-surface-container rounded-lg p-1">
+<button class="px-md py-xs rounded-md bg-surface-container-lowest text-primary shadow-sm font-label-caps text-label-caps">KM</button>
+<button class="px-md py-xs rounded-md text-on-surface-variant font-label-caps text-label-caps hover:bg-surface-container-low transition-colors">MI</button>
+</div>
+</div>
+</section>
+<!-- Data Section -->
+<section class="bg-surface-container-lowest rounded-xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.05)] flex flex-col gap-md border border-surface-container-low">
+<h2 class="font-h3 text-h3 text-on-surface border-b border-surface-container-high pb-sm mb-xs flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">database</span>
+                Data
+            </h2>
+<button class="w-full flex items-center justify-center gap-sm py-sm px-md rounded-lg border border-outline-variant text-on-surface font-label-caps text-label-caps hover:bg-surface-container-low transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                Export Data
+            </button>
+<button class="w-full flex items-center justify-center gap-sm py-sm px-md rounded-lg border border-error text-error font-label-caps text-label-caps hover:bg-error-container transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+                Clear Cache
+            </button>
+</section>
+<div class="flex justify-center pt-sm pb-xl">
+<span class="font-body-md text-body-md text-on-surface-variant">Version 1.0.0</span>
+</div>
+</main>
+</body></html>

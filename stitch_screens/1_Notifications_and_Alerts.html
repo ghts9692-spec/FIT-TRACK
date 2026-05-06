@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FitTrack Pro - Notifications</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Lexend:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-primary-fixed-variant": "#00497d",
+                        "surface-container-highest": "#dfe2ea",
+                        "on-background": "#181c22",
+                        "on-tertiary-fixed": "#2e1500",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb77b",
+                        "on-secondary-container": "#653900",
+                        "on-tertiary-fixed-variant": "#6d3900",
+                        "on-primary-fixed": "#001d36",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#d7dae2",
+                        "surface-tint": "#0061a4",
+                        "on-secondary-fixed": "#2c1600",
+                        "secondary-container": "#ff9800",
+                        "primary-fixed": "#d1e4ff",
+                        "surface-container-low": "#f1f3fc",
+                        "secondary": "#8b5000",
+                        "inverse-on-surface": "#eef1f9",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "background": "#f8f9ff",
+                        "on-secondary-fixed-variant": "#693c00",
+                        "on-tertiary-container": "#452200",
+                        "surface-container": "#ebeef6",
+                        "surface-bright": "#f8f9ff",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#bfc7d4",
+                        "secondary-fixed": "#ffdcbe",
+                        "tertiary": "#904d00",
+                        "surface-variant": "#dfe2ea",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb870",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#ffdcc2",
+                        "inverse-primary": "#9ecaff",
+                        "on-surface": "#181c22",
+                        "on-surface-variant": "#404752",
+                        "primary-fixed-dim": "#9ecaff",
+                        "primary-container": "#2196f3",
+                        "primary": "#0061a4",
+                        "inverse-surface": "#2d3137",
+                        "tertiary-container": "#db7900",
+                        "on-primary-container": "#002c4f",
+                        "surface": "#f8f9ff",
+                        "surface-container-high": "#e5e8f0",
+                        "error": "#ba1a1a",
+                        "outline": "#707883"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "lg": "24px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "2xl": "48px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "safe": "env(safe-area-inset-bottom)"
+                    },
+                    fontFamily: {
+                        "body-lg": ["Inter"],
+                        "h1": ["Lexend"],
+                        "label-caps": ["Inter"],
+                        "h3": ["Lexend"],
+                        "data-display": ["Lexend"],
+                        "h2": ["Lexend"],
+                        "body-md": ["Inter"]
+                    },
+                    fontSize: {
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "h1": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h3": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "data-display": ["48px", { "lineHeight": "48px", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "h2": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Hide scrollbar for a cleaner mobile look */
+        ::-webkit-scrollbar {
+            display: none;
+        }
+        * {
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-highest flex justify-center">
+<!-- Mobile Screen Container -->
+<div class="w-full max-w-[375px] min-h-[812px] bg-background relative overflow-hidden flex flex-col shadow-2xl">
+<!-- TopAppBar (From JSON) -->
+<header class="bg-surface w-full top-0 sticky shadow-sm z-40 flex justify-between items-center px-lg py-md max-w-full mx-auto">
+<div class="flex items-center gap-md">
+<button class="text-primary hover:bg-surface-container-low transition-colors rounded-full p-sm active:scale-95 duration-200 flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+<h1 class="font-h1 text-h1 text-primary">FitTrack Pro</h1>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden hover:bg-surface-container-low transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-on-surface-variant">person</span>
+</button>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto px-md py-lg pb-32 flex flex-col gap-lg">
+<!-- Page Title -->
+<div class="px-sm">
+<h2 class="font-h2 text-h2 text-on-surface">Notifications</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">Manage your alerts and reminders.</p>
+</div>
+<!-- Settings Card -->
+<div class="bg-surface rounded-xl shadow-sm border border-outline-variant/20 overflow-hidden">
+<!-- Toggle Row -->
+<div class="p-md flex justify-between items-center">
+<div>
+<h3 class="font-h3 text-h3 text-on-surface">Allow Notifications</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Receive alerts for workouts</p>
+</div>
+<!-- Custom Toggle Switch (Active State) -->
+<div class="w-14 h-7 bg-primary rounded-full relative cursor-pointer shadow-inner flex items-center px-1">
+<div class="w-5 h-5 bg-on-primary rounded-full shadow-sm absolute right-1 transition-all"></div>
+</div>
+</div>
+<div class="h-[1px] bg-outline-variant/20 mx-md"></div>
+<!-- Time Picker Row -->
+<div class="p-md flex justify-between items-center">
+<div class="flex items-center gap-sm text-on-surface-variant">
+<span class="material-symbols-outlined">schedule</span>
+<h3 class="font-body-lg text-body-lg text-on-surface">Reminder Time</h3>
+</div>
+<button class="bg-surface-container hover:bg-surface-container-high transition-colors px-md py-sm rounded-lg font-h3 text-h3 text-primary flex items-center gap-xs">
+                        8:00 AM
+                    </button>
+</div>
+<div class="h-[1px] bg-outline-variant/20 mx-md"></div>
+<!-- Days Selector -->
+<div class="p-md">
+<h3 class="font-body-lg text-body-lg text-on-surface mb-md">Active Days</h3>
+<div class="flex justify-between w-full">
+<!-- M (Active) -->
+<button class="w-10 h-10 rounded-full bg-primary text-on-primary font-h3 text-h3 flex items-center justify-center shadow-sm">M</button>
+<!-- T (Active) -->
+<button class="w-10 h-10 rounded-full bg-primary text-on-primary font-h3 text-h3 flex items-center justify-center shadow-sm">T</button>
+<!-- W (Active) -->
+<button class="w-10 h-10 rounded-full bg-primary text-on-primary font-h3 text-h3 flex items-center justify-center shadow-sm">W</button>
+<!-- T (Active) -->
+<button class="w-10 h-10 rounded-full bg-primary text-on-primary font-h3 text-h3 flex items-center justify-center shadow-sm">T</button>
+<!-- F (Active) -->
+<button class="w-10 h-10 rounded-full bg-primary text-on-primary font-h3 text-h3 flex items-center justify-center shadow-sm">F</button>
+<!-- S (Inactive) -->
+<button class="w-10 h-10 rounded-full bg-surface-container text-on-surface-variant font-h3 text-h3 flex items-center justify-center border border-outline-variant/30">S</button>
+<!-- S (Inactive) -->
+<button class="w-10 h-10 rounded-full bg-surface-container text-on-surface-variant font-h3 text-h3 flex items-center justify-center border border-outline-variant/30">S</button>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full bg-surface text-primary border border-primary hover:bg-primary-fixed transition-colors py-sm rounded-lg font-h3 text-h3 flex justify-center items-center gap-sm shadow-sm">
+<span class="material-symbols-outlined">notifications_active</span>
+                Test Notification
+            </button>
+<!-- Visual Mockup Area -->
+<div class="mt-sm flex flex-col gap-sm">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant px-sm">PREVIEW</h3>
+<div class="relative w-full h-48 bg-surface-container-high rounded-xl overflow-hidden flex items-start justify-center pt-lg border border-outline-variant/20 shadow-inner">
+<!-- Stylized Background for Mockup -->
+<div class="absolute inset-0 opacity-20 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary-fixed to-transparent"></div>
+<!-- iOS Style Notification Banner -->
+<div class="relative w-[90%] bg-surface-container-lowest rounded-[20px] shadow-[0_8px_30px_rgb(0,0,0,0.12)] p-md flex gap-md items-center z-10 animate-fade-in-down">
+<!-- App Icon Area -->
+<div class="w-12 h-12 bg-primary rounded-[10px] flex items-center justify-center shadow-sm shrink-0">
+<span class="material-symbols-outlined text-on-primary text-[28px]" data-weight="fill">fitness_center</span>
+</div>
+<!-- Content Area -->
+<div class="flex-1">
+<div class="flex justify-between items-baseline mb-xs">
+<h4 class="font-h3 text-h3 text-on-surface text-[15px] leading-tight tracking-tight">FitTrack Pro</h4>
+<span class="font-body-md text-body-md text-on-surface-variant text-[13px]">now</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-medium text-[15px] leading-snug">Time to Workout!</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-[14px] mt-xs line-clamp-1">Your 8:00 AM strength session is ready.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (From JSON) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-md pb-safe bg-surface-container-lowest h-20 rounded-t-xl shadow-[0_-4px_20px_rgba(0,0,0,0.05)] max-w-[375px] left-1/2 -translate-x-1/2">
+<!-- Home (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-xl py-xs hover:bg-surface-container-high transition-all active:scale-90 duration-150 rounded-lg">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-caps text-label-caps">Home</span>
+</button>
+<!-- Explore (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-xl py-xs hover:bg-surface-container-high transition-all active:scale-90 duration-150 rounded-lg">
+<span class="material-symbols-outlined mb-1">search</span>
+<span class="font-label-caps text-label-caps">Explore</span>
+</button>
+<!-- Favorites (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-xl py-xs hover:bg-surface-container-high transition-all active:scale-90 duration-150 rounded-lg">
+<span class="material-symbols-outlined mb-1">favorite</span>
+<span class="font-label-caps text-label-caps">Favorites</span>
+</button>
+<!-- Profile (Active - Contextually mapped to Settings/Notifications) -->
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-xl py-xs hover:bg-surface-container-high transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined mb-1" data-weight="fill">person</span>
+<span class="font-label-caps text-label-caps font-bold">Profile</span>
+</button>
+</nav>
+</div>
+</body></html>

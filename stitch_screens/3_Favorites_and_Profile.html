@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FitTrack Pro - Favorites / Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#00497d",
+                        "surface-container-highest": "#dfe2ea",
+                        "on-background": "#181c22",
+                        "on-tertiary-fixed": "#2e1500",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb77b",
+                        "on-secondary-container": "#653900",
+                        "on-tertiary-fixed-variant": "#6d3900",
+                        "on-primary-fixed": "#001d36",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#d7dae2",
+                        "surface-tint": "#0061a4",
+                        "on-secondary-fixed": "#2c1600",
+                        "secondary-container": "#ff9800",
+                        "primary-fixed": "#d1e4ff",
+                        "surface-container-low": "#f1f3fc",
+                        "secondary": "#8b5000",
+                        "inverse-on-surface": "#eef1f9",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "background": "#f8f9ff",
+                        "on-secondary-fixed-variant": "#693c00",
+                        "on-tertiary-container": "#452200",
+                        "surface-container": "#ebeef6",
+                        "surface-bright": "#f8f9ff",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#bfc7d4",
+                        "secondary-fixed": "#ffdcbe",
+                        "tertiary": "#904d00",
+                        "surface-variant": "#dfe2ea",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb870",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#ffdcc2",
+                        "inverse-primary": "#9ecaff",
+                        "on-surface": "#181c22",
+                        "on-surface-variant": "#404752",
+                        "primary-fixed-dim": "#9ecaff",
+                        "primary-container": "#2196f3",
+                        "primary": "#0061a4",
+                        "inverse-surface": "#2d3137",
+                        "tertiary-container": "#db7900",
+                        "on-primary-container": "#002c4f",
+                        "surface": "#f8f9ff",
+                        "surface-container-high": "#e5e8f0",
+                        "error": "#ba1a1a",
+                        "outline": "#707883"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "2xl": "48px",
+                        "md": "16px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "h1": ["Lexend"],
+                        "label-caps": ["Inter"],
+                        "h3": ["Lexend"],
+                        "data-display": ["Lexend"],
+                        "h2": ["Lexend"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "h1": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "h3": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "data-display": ["48px", {"lineHeight": "48px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                        "h2": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 20px); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-lg min-h-screen flex flex-col w-full max-w-[375px] mx-auto md:max-w-full overflow-x-hidden relative">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-container w-full top-0 sticky shadow-sm dark:bg-surface-container-high z-40">
+<div class="flex justify-between items-center px-lg py-md w-full max-w-full mx-auto">
+<button aria-label="Menu" class="text-on-surface-variant dark:text-outline active:scale-95 duration-200 p-sm hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+<h1 class="font-h1 text-h1 text-primary dark:text-primary-fixed">FitTrack Pro</h1>
+<button aria-label="User profile avatar" class="active:scale-95 duration-200 rounded-full overflow-hidden hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors">
+<img alt="User Profile" class="w-8 h-8 object-cover" data-alt="A close-up studio portrait of a fit, athletic young woman looking confidently at the camera. The background is a clean, bright, light-mode white. The lighting is soft and flattering, creating a premium, modern aesthetic consistent with a high-end fitness tracking app interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1J1AhDUCTjiFiANMw4PH0ve5zdhRdkNhFGlwys4bq4h2DpmrhtjCm3r5yEGrzu_CkgR0RXAU_YAiiOgpIMCXyI8qYeUZBZ7VpoRmK-Y_Py68lOykQyfacX1LPZTTaDZjkNbyC3WrZYHkhjRsRayOJKl4ZWLnTgMUHh8MzwXh5gE9jcIFaSSeYIriD0TKu8hT-GzMseBmS6QhODjI4IfYJXRqRxjXmp2PrKs4UxzQY4fZvhUXkt9ZOGk-qd7NpkGsgVw3IbkC-6CXB"/>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pb-32 px-lg pt-lg flex flex-col gap-lg">
+<!-- Profile Header Bento -->
+<section class="bg-surface-container-lowest rounded-xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-surface-container-highest flex flex-col items-center gap-md">
+<div class="relative">
+<img alt="User Profile Large" class="w-24 h-24 rounded-full object-cover border-4 border-surface" data-alt="A close-up studio portrait of a fit, athletic young woman looking confidently at the camera. The background is a clean, bright, light-mode white. The lighting is soft and flattering, creating a premium, modern aesthetic consistent with a high-end fitness tracking app interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLQa8t1Ce0oeSrn8-66a6a4h53ok7hbTq1aUdaN-SpwwaNB5rRbUJLns3LN0nia57aBzGMCNJIF40Aj75hLWUUDsUaBhOBxZNU_TxX-w8Hz6wXk2UsqphS1JEyCMHnDMfnQ40o-ndfut1al0jZhrWGMRhbR5hVDgYvD6_IQ2yHjXaKpsNiHj6RKnTwiWetXKjionTAcT1PpTm40IxA9y-eLAiF1Zl7cIyh7GSGqcLNLGkGEfYEuk0KgoXaCTHRxs0v_a3PE8LXvXFN"/>
+<button class="absolute bottom-0 right-0 bg-primary-container text-on-primary-container rounded-full p-xs shadow-sm hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+<div class="text-center">
+<h2 class="font-h2 text-h2 text-on-surface">Alex Fitness</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">alex.fit@fittrack.pro</p>
+</div>
+<button class="w-full bg-surface-container-low text-primary font-body-lg text-body-lg py-sm px-md rounded-lg border border-outline-variant hover:bg-surface-container transition-colors active:scale-95 duration-150">
+                Edit Profile
+            </button>
+</section>
+<!-- Stats Grid Bento -->
+<section class="grid grid-cols-3 gap-sm">
+<div class="bg-surface-container-lowest rounded-xl p-sm shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-surface-container-highest flex flex-col items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-h3 text-h3 text-on-surface">12</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Saved</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-sm shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-surface-container-highest flex flex-col items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="font-h3 text-h3 text-on-surface">5</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Day Streak</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-sm shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-surface-container-highest flex flex-col items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<span class="font-h3 text-h3 text-on-surface">3</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Badges</span>
+</div>
+</section>
+<!-- Favorited Workouts Section -->
+<section class="flex flex-col gap-sm">
+<div class="flex justify-between items-end mb-xs">
+<h3 class="font-h3 text-h3 text-on-surface">Favorited Workouts</h3>
+<div class="flex items-center gap-xs text-on-surface-variant opacity-70">
+<span class="material-symbols-outlined text-[16px]">cloud_done</span>
+<span class="font-label-caps text-label-caps">Synced</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<!-- Workout Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-surface-container-highest relative group">
+<div class="h-32 bg-surface-container-low relative">
+<img alt="HIIT Workout" class="w-full h-full object-cover" data-alt="A high-energy photograph of a fitness studio with dumbbells and kettlebells neatly arranged on the floor. The lighting is bright and clean, reflecting a modern, premium workout environment. The color palette emphasizes cool whites and steel grays, fitting a minimalist app design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBewPz9WQOQAhRmwZdO-tAJ2batgpWn1ppjYaDQjRiS23w9ktJ7iPzTuzILsPNMOrvyBNQKVTkbBdQO5rcxOTyeV3dUP0xWL123Nf-W1GblZko8DfYCMSxhrFSSg_DGEu26otmxq2KCh2GL8LxuBEAuYoOHUG-d6HiSgi2UONrH6cSORG4FBC1AeDHI4x1YcuhmRqQtwJe0JwcLtXqDDaTIB1PJ-VSgJibxb1ASnVQuo2c9tMliL-X07pN2tvovmambQWNLInhhYXJ9"/>
+<button class="absolute top-sm right-sm bg-surface-container-lowest/80 backdrop-blur-sm rounded-full p-xs text-primary shadow-sm active:scale-95">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="p-sm flex flex-col gap-xs">
+<div class="flex gap-xs">
+<span class="bg-primary/10 text-primary font-label-caps text-label-caps px-2 py-1 rounded-full">HIIT</span>
+</div>
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold line-clamp-1">Morning Burn</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">30 min • Intense</p>
+</div>
+</div>
+<!-- Workout Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-surface-container-highest relative group">
+<div class="h-32 bg-surface-container-low relative">
+<img alt="Strength Training" class="w-full h-full object-cover" data-alt="A focused shot of a person lifting a heavy barbell in a modern gym. The image is brightly lit with a clean, light-mode aesthetic. The background is slightly blurred to keep focus on the weights, utilizing a palette of soft grays and bright whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJWxsXsFchqJ8mVoGaiJ0mPadVc5F4mkaJtTuVbjA4iPpVxgoqoq1YsCPf52tYjD75Hs6RYGQa6jwcOCZz9FR0ZGEepD5SnVEsd8mkEVVhbQLR7Kh_R6HUTw7O8hQSCcUeLivmYlyH5ax0Y54KQdglQQBwb-JfTYvvlWIVPtsORM11xAvDWojUxT7L64t9ef3TYjdAdd1LRiEPNZhpjnfo_snP2X63EWoPL3PxpUqwbvcZxwor4X-n8KdwxO3FjEld0gritQek7zmS"/>
+<button class="absolute top-sm right-sm bg-surface-container-lowest/80 backdrop-blur-sm rounded-full p-xs text-primary shadow-sm active:scale-95">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="p-sm flex flex-col gap-xs">
+<div class="flex gap-xs">
+<span class="bg-secondary-container/20 text-on-secondary-container font-label-caps text-label-caps px-2 py-1 rounded-full">Strength</span>
+</div>
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold line-clamp-1">Upper Body Power</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">45 min • Medium</p>
+</div>
+</div>
+<!-- Workout Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-surface-container-highest relative group">
+<div class="h-32 bg-surface-container-low relative">
+<img alt="Yoga Session" class="w-full h-full object-cover" data-alt="A serene image of a woman practicing yoga on a mat in a bright, sunlit room. The aesthetic is clean, minimal, and calming, aligning with a light-mode UI. Soft shadows and a neutral color palette dominate the scene, evoking peaceful energy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQZPh2U2zx02iEAM0JXlG2g5pmHLUt4PMo-LCE6bqjP1DdIt2eq4--IlKxHqr7-9D4bDnnY83zWx2xrcuSeRvBDX8Ahyico3ABA6E4yXxqk4hVewXh1H5IWltw3vIk8lgmJd-5eDWnHpOYt2_7u7BbmNfR1quMgUF6DvvFBboJBQvTB1URbDqmMRg_vkm0HWGl6y-PKeNsY_IV8I8n3C1wAyqU48Y3VluoIu_4jl1mD7j9VrN5ckETuaNgH1-t6lRsmF5Jncdnek3E"/>
+<button class="absolute top-sm right-sm bg-surface-container-lowest/80 backdrop-blur-sm rounded-full p-xs text-primary shadow-sm active:scale-95">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="p-sm flex flex-col gap-xs">
+<div class="flex gap-xs">
+<span class="bg-tertiary-container/20 text-on-tertiary-container font-label-caps text-label-caps px-2 py-1 rounded-full">Recovery</span>
+</div>
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold line-clamp-1">Evening Flow</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">20 min • Light</p>
+</div>
+</div>
+<!-- Workout Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-surface-container-highest relative group flex items-center justify-center bg-surface-container-low/50 border-dashed">
+<div class="p-sm flex flex-col items-center gap-xs text-center text-on-surface-variant opacity-70">
+<span class="material-symbols-outlined text-[32px]">add_circle</span>
+<h4 class="font-body-lg text-body-lg font-semibold">Discover More</h4>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-md pb-safe bg-surface-container-lowest dark:bg-on-background h-20 shadow-[0_-4px_16px_rgba(0,0,0,0.05)] md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-xl py-xs hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-all active:scale-90 duration-150 rounded-lg" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-label-caps mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-xl py-xs hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-all active:scale-90 duration-150 rounded-lg" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-caps text-label-caps mt-1">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-xl py-xs hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-all active:scale-90 duration-150 rounded-lg" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-caps text-label-caps mt-1">Favorites</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-on-primary-fixed-variant text-on-primary-container dark:text-primary-fixed rounded-full px-xl py-xs hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-caps text-label-caps mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

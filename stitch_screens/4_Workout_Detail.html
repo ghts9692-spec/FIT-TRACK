@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FitTrack Pro - Barbell Squats</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Lexend:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#00497d",
+                    "surface-container-highest": "#dfe2ea",
+                    "on-background": "#181c22",
+                    "on-tertiary-fixed": "#2e1500",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb77b",
+                    "on-secondary-container": "#653900",
+                    "on-tertiary-fixed-variant": "#6d3900",
+                    "on-primary-fixed": "#001d36",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#d7dae2",
+                    "surface-tint": "#0061a4",
+                    "on-secondary-fixed": "#2c1600",
+                    "secondary-container": "#ff9800",
+                    "primary-fixed": "#d1e4ff",
+                    "surface-container-low": "#f1f3fc",
+                    "secondary": "#8b5000",
+                    "inverse-on-surface": "#eef1f9",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "background": "#f8f9ff",
+                    "on-secondary-fixed-variant": "#693c00",
+                    "on-tertiary-container": "#452200",
+                    "surface-container": "#ebeef6",
+                    "surface-bright": "#f8f9ff",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#bfc7d4",
+                    "secondary-fixed": "#ffdcbe",
+                    "tertiary": "#904d00",
+                    "surface-variant": "#dfe2ea",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#ffb870",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#ffdcc2",
+                    "inverse-primary": "#9ecaff",
+                    "on-surface": "#181c22",
+                    "on-surface-variant": "#404752",
+                    "primary-fixed-dim": "#9ecaff",
+                    "primary-container": "#2196f3",
+                    "primary": "#0061a4",
+                    "inverse-surface": "#2d3137",
+                    "tertiary-container": "#db7900",
+                    "on-primary-container": "#002c4f",
+                    "surface": "#f8f9ff",
+                    "surface-container-high": "#e5e8f0",
+                    "error": "#ba1a1a",
+                    "outline": "#707883"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "2xl": "48px",
+                    "md": "16px",
+                    "xl": "32px"
+            },
+            "fontFamily": {
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "h1": [
+                            "Lexend"
+                    ],
+                    "label-caps": [
+                            "Inter"
+                    ],
+                    "h3": [
+                            "Lexend"
+                    ],
+                    "data-display": [
+                            "Lexend"
+                    ],
+                    "h2": [
+                            "Lexend"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "body-lg": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "h1": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "h3": [
+                            "20px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "data-display": [
+                            "48px",
+                            {
+                                    "lineHeight": "48px",
+                                    "letterSpacing": "-0.04em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "h2": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom ambient shadow as per guidelines */
+        .ambient-shadow {
+            box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-lg text-body-lg antialiased selection:bg-primary-container selection:text-on-primary-container pb-32">
+<header class="fixed top-0 w-full flex justify-between items-center px-lg py-md z-50">
+<button class="w-10 h-10 flex items-center justify-center bg-surface/70 backdrop-blur-md rounded-full text-on-surface shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center bg-surface/70 backdrop-blur-md rounded-full text-on-surface shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</header>
+<div class="w-full h-80 relative bg-surface-container-highest">
+<img alt="Athlete performing a back squat" class="w-full h-full object-cover object-top" data-alt="A focused athlete performing a heavy barbell back squat in a pristine, modern training facility. The scene is brightly lit with cool, high-key studio lighting that emphasizes the clean lines of the equipment and the athlete's muscular engagement. The background features expansive white walls and light grey rubber flooring, creating a minimalist, calm, yet intensely motivating atmosphere synonymous with high-end professional fitness apps." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcdDIDkLMTZP1NYydrz-DqR-dnEY26fYVQeVXHeKrWE3kLZ1SFU-oUYxkigpx0ULC_QJcMVa6Psn-JMA0QHI_rUEgk8elSlls6Al_6qdtvPzMUKMakLh_StwJCkmKpPVNVYKY4ySZkNwb2bxkHQlsSELlB17OI4aPrM1SN1P4uIxPczohq3U003iM5a30lp6dWPAiVkAszCkkCNJFoQku6U03MsCrEidbJXEP241TPmNo2_O_jGZNqhB2qyMPTsRMIE6diKchLwPvE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60"></div>
+</div>
+<main class="relative bg-background rounded-t-2xl -mt-6 px-lg pt-lg z-10 flex flex-col gap-lg">
+<div class="flex flex-col gap-xs">
+<h1 class="font-h1 text-h1 text-on-background">Barbell Squats</h1>
+<div class="flex flex-wrap gap-sm mt-xs">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-caps text-label-caps px-md py-xs rounded-full border border-primary-fixed-dim">Legs</span>
+<span class="bg-surface-container text-on-surface-variant font-label-caps text-label-caps px-md py-xs rounded-full border border-outline-variant">Full Body</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<div class="bg-surface rounded-xl p-md ambient-shadow border border-surface-variant flex flex-col gap-xs">
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center mb-xs">
+<span class="material-symbols-outlined text-outline">fitness_center</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline">Equipment</span>
+<span class="font-h3 text-h3 text-on-surface">Barbell</span>
+</div>
+<div class="bg-surface rounded-xl p-md ambient-shadow border border-surface-variant flex flex-col gap-xs">
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center mb-xs">
+<span class="material-symbols-outlined text-outline">speed</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline">Difficulty</span>
+<span class="font-h3 text-h3 text-on-surface">Intermediate</span>
+</div>
+</div>
+<div class="bg-primary-fixed text-on-primary-fixed rounded-xl p-md ambient-shadow flex items-center justify-between border border-primary-fixed-dim">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-surface/40 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">target</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-80">Recommended Target</span>
+<span class="font-h3 text-h3">4 Sets × 10 Reps</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-md mt-sm">
+<h2 class="font-h2 text-h2 text-on-background">Instructions</h2>
+<div class="flex flex-col gap-md">
+<div class="flex gap-md">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface flex-shrink-0 flex items-center justify-center font-label-caps text-label-caps">1</div>
+<p class="font-body-md text-body-md text-on-surface-variant pt-xs">Stand with your feet shoulder-width apart, resting the barbell comfortably on your upper back.</p>
+</div>
+<div class="w-full h-px bg-surface-container"></div>
+<div class="flex gap-md">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface flex-shrink-0 flex items-center justify-center font-label-caps text-label-caps">2</div>
+<p class="font-body-md text-body-md text-on-surface-variant pt-xs">Keep your chest up and core braced as you hinge at the hips and bend your knees to lower your body.</p>
+</div>
+<div class="w-full h-px bg-surface-container"></div>
+<div class="flex gap-md">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface flex-shrink-0 flex items-center justify-center font-label-caps text-label-caps">3</div>
+<p class="font-body-md text-body-md text-on-surface-variant pt-xs">Lower yourself until your thighs are at least parallel to the floor, maintaining a neutral spine.</p>
+</div>
+<div class="w-full h-px bg-surface-container"></div>
+<div class="flex gap-md">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface flex-shrink-0 flex items-center justify-center font-label-caps text-label-caps">4</div>
+<p class="font-body-md text-body-md text-on-surface-variant pt-xs">Drive forcefully through your heels to return to the starting position.</p>
+</div>
+<div class="w-full h-px bg-surface-container"></div>
+<div class="flex gap-md">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface flex-shrink-0 flex items-center justify-center font-label-caps text-label-caps">5</div>
+<p class="font-body-md text-body-md text-on-surface-variant pt-xs">Squeeze your glutes at the top of the movement before beginning the next repetition.</p>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 w-full bg-background/90 backdrop-blur-xl border-t border-surface-container p-md pb-lg z-50">
+<button class="w-full bg-primary-container text-on-primary py-md rounded-lg font-h3 text-h3 flex justify-center items-center ambient-shadow active:scale-[0.98] transition-transform">
+            Start Workout
+        </button>
+</div>
+</body></html>

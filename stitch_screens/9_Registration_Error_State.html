@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FitTrack Pro - Registration</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Lexend:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#00497d",
+                        "surface-container-highest": "#dfe2ea",
+                        "on-background": "#181c22",
+                        "on-tertiary-fixed": "#2e1500",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb77b",
+                        "on-secondary-container": "#653900",
+                        "on-tertiary-fixed-variant": "#6d3900",
+                        "on-primary-fixed": "#001d36",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#d7dae2",
+                        "surface-tint": "#0061a4",
+                        "on-secondary-fixed": "#2c1600",
+                        "secondary-container": "#ff9800",
+                        "primary-fixed": "#d1e4ff",
+                        "surface-container-low": "#f1f3fc",
+                        "secondary": "#8b5000",
+                        "inverse-on-surface": "#eef1f9",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "background": "#f8f9ff",
+                        "on-secondary-fixed-variant": "#693c00",
+                        "on-tertiary-container": "#452200",
+                        "surface-container": "#ebeef6",
+                        "surface-bright": "#f8f9ff",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#bfc7d4",
+                        "secondary-fixed": "#ffdcbe",
+                        "tertiary": "#904d00",
+                        "surface-variant": "#dfe2ea",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb870",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#ffdcc2",
+                        "inverse-primary": "#9ecaff",
+                        "on-surface": "#181c22",
+                        "on-surface-variant": "#404752",
+                        "primary-fixed-dim": "#9ecaff",
+                        "primary-container": "#2196f3",
+                        "primary": "#0061a4",
+                        "inverse-surface": "#2d3137",
+                        "tertiary-container": "#db7900",
+                        "on-primary-container": "#002c4f",
+                        "surface": "#f8f9ff",
+                        "surface-container-high": "#e5e8f0",
+                        "error": "#ba1a1a",
+                        "outline": "#707883"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "2xl": "48px",
+                        "md": "16px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "h1": ["Lexend"],
+                        "label-caps": ["Inter"],
+                        "h3": ["Lexend"],
+                        "data-display": ["Lexend"],
+                        "h2": ["Lexend"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "h1": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h3": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "data-display": ["48px", { "lineHeight": "48px", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "h2": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col items-center justify-center">
+<div class="w-full max-w-[375px] h-full min-h-[812px] bg-surface-container-lowest relative flex flex-col shadow-2xl overflow-hidden mx-auto">
+<!-- Progress Bar (Top) -->
+<div class="w-full h-1 bg-surface-container-high absolute top-0 left-0">
+<div class="h-full bg-primary-container w-1/3 rounded-r-full"></div>
+</div>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col px-lg pt-2xl pb-lg">
+<!-- Branding / Header -->
+<div class="flex flex-col items-center mb-xl mt-lg">
+<div class="w-16 h-16 bg-primary-container rounded-xl flex items-center justify-center mb-md shadow-sm">
+<span class="material-symbols-outlined text-on-primary font-h1 text-h1" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+</div>
+<h1 class="font-h1 text-h1 text-primary text-center">FitTrack Pro</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-sm text-center">Create your account to start tracking your professional fitness journey.</p>
+</div>
+<!-- Registration Form -->
+<form class="flex flex-col gap-md flex-1"><div class="bg-error-container text-on-error-container p-md rounded-lg flex items-center gap-sm mb-sm"><span class="material-symbols-outlined text-error">error</span><p class="font-body-md text-body-md">Email already in use. Please try another one or log in.</p></div>
+<!-- Username Field -->
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-md flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">person</span>
+</div>
+<input class="w-full pl-[48px] pr-md py-sm bg-surface font-body-md text-body-md text-on-surface border border-outline-variant rounded-lg focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors placeholder:text-outline-variant h-12" id="username" name="username" placeholder="Username" type="text"/>
+</div>
+<!-- Email Field -->
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-md flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">mail</span>
+</div>
+<input class="w-full pl-[48px] pr-md py-sm bg-surface font-body-md text-body-md text-on-surface border rounded-lg focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors placeholder:text-outline-variant h-12 border-error" id="email" name="email" placeholder="Email address" type="email"/>
+</div>
+<!-- Password Field -->
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-md flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">lock</span>
+</div>
+<input class="w-full pl-[48px] pr-md py-sm bg-surface font-body-md text-body-md text-on-surface border border-outline-variant rounded-lg focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors placeholder:text-outline-variant h-12" id="password" name="password" placeholder="Password" type="password"/>
+<div class="absolute inset-y-0 right-0 pr-md flex items-center cursor-pointer">
+<span class="material-symbols-outlined text-outline hover:text-on-surface-variant transition-colors">visibility_off</span>
+</div>
+</div>
+<!-- Terms and Conditions -->
+<div class="flex items-start mt-sm gap-sm">
+<div class="flex items-center h-5 mt-xs">
+<input class="w-4 h-4 text-primary bg-surface border-outline-variant rounded focus:ring-primary focus:ring-2" id="terms" name="terms" type="checkbox"/>
+</div>
+<label class="font-body-md text-body-md text-on-surface-variant" for="terms">
+                        I agree to the <a class="text-primary hover:text-primary-container underline transition-colors" href="#">Terms of Service</a> and <a class="text-primary hover:text-primary-container underline transition-colors" href="#">Privacy Policy</a>.
+                    </label>
+</div>
+<!-- Spacer -->
+<div class="flex-1"></div>
+<!-- Actions -->
+<div class="flex flex-col gap-md mt-xl">
+<button class="w-full bg-primary-container text-on-primary font-h3 text-h3 py-md rounded-lg shadow-sm hover:bg-primary transition-colors flex items-center justify-center gap-sm" type="button">
+<span>Sign Up</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">arrow_forward</span>
+</button>
+<p class="font-body-md text-body-md text-center text-on-surface-variant">
+                        Already have an account? <a class="text-primary font-semibold hover:text-primary-container transition-colors" href="#">Login</a>
+</p>
+</div>
+</form>
+</div>
+</div>
+</body></html>

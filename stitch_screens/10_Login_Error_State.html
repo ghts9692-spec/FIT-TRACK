@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FitTrack Pro - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Lexend:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#00497d",
+                    "surface-container-highest": "#dfe2ea",
+                    "on-background": "#181c22",
+                    "on-tertiary-fixed": "#2e1500",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb77b",
+                    "on-secondary-container": "#653900",
+                    "on-tertiary-fixed-variant": "#6d3900",
+                    "on-primary-fixed": "#001d36",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#d7dae2",
+                    "surface-tint": "#0061a4",
+                    "on-secondary-fixed": "#2c1600",
+                    "secondary-container": "#ff9800",
+                    "primary-fixed": "#d1e4ff",
+                    "surface-container-low": "#f1f3fc",
+                    "secondary": "#8b5000",
+                    "inverse-on-surface": "#eef1f9",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "background": "#f8f9ff",
+                    "on-secondary-fixed-variant": "#693c00",
+                    "on-tertiary-container": "#452200",
+                    "surface-container": "#ebeef6",
+                    "surface-bright": "#f8f9ff",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#bfc7d4",
+                    "secondary-fixed": "#ffdcbe",
+                    "tertiary": "#904d00",
+                    "surface-variant": "#dfe2ea",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#ffb870",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#ffdcc2",
+                    "inverse-primary": "#9ecaff",
+                    "on-surface": "#181c22",
+                    "on-surface-variant": "#404752",
+                    "primary-fixed-dim": "#9ecaff",
+                    "primary-container": "#2196f3",
+                    "primary": "#0061a4",
+                    "inverse-surface": "#2d3137",
+                    "tertiary-container": "#db7900",
+                    "on-primary-container": "#002c4f",
+                    "surface": "#f8f9ff",
+                    "surface-container-high": "#e5e8f0",
+                    "error": "#ba1a1a",
+                    "outline": "#707883"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "2xl": "48px",
+                    "md": "16px",
+                    "xl": "32px"
+            },
+            "fontFamily": {
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "h1": [
+                            "Lexend"
+                    ],
+                    "label-caps": [
+                            "Inter"
+                    ],
+                    "h3": [
+                            "Lexend"
+                    ],
+                    "data-display": [
+                            "Lexend"
+                    ],
+                    "h2": [
+                            "Lexend"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "body-lg": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "h1": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "h3": [
+                            "20px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "data-display": [
+                            "48px",
+                            {
+                                    "lineHeight": "48px",
+                                    "letterSpacing": "-0.04em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "h2": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        /* Base styles mapping typography from config */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9ff;
+        }
+        h1, h2, h3, .data-display {
+            font-family: 'Lexend', sans-serif;
+        }
+        
+        /* Ambient Shadow Utility */
+        .ambient-shadow {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex items-center justify-center p-lg sm:p-2xl selection:bg-primary-container selection:text-on-primary-container">
+<!-- 
+      Navigation Shell (TopAppBar & BottomNavBar) is explicitly SUPPRESSED here. 
+      Rule: Linear/Transactional intent (Login page) prioritizes the canvas. 
+    -->
+<main class="w-full max-w-[400px] flex flex-col gap-2xl">
+<!-- Header Section -->
+<header class="flex flex-col items-center justify-center gap-sm mt-2xl">
+<div class="w-16 h-16 bg-primary-container text-on-primary-container rounded-2xl flex items-center justify-center ambient-shadow mb-sm">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+</div>
+<h1 class="font-h1 text-h1 text-primary tracking-tight">FitTrack Pro</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant text-center px-lg">
+                Your professional coach awaits. Sign in to continue.
+            </p>
+</header>
+<!-- Login Form Card -->
+<section class="bg-surface rounded-xl ambient-shadow p-xl border border-surface-container-highest">
+<form class="flex flex-col gap-lg"><div class="bg-error-container text-on-error-container p-md rounded-lg flex items-center gap-sm mb-xs">
+<span class="material-symbols-outlined text-[20px]">error</span>
+<p class="font-body-md text-body-md">Invalid email or password. Please try again.</p>
+</div>
+<!-- Email Input -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest pl-xs" for="email">Email</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-md text-outline-variant pointer-events-none">person</span>
+<input class="w-full bg-surface border rounded-lg py-md pl-2xl pr-md font-body-lg text-body-lg text-on-surface placeholder:text-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all border-error" id="email" name="email" placeholder="coach@example.com" required="" type="email"/>
+</div>
+</div>
+<!-- Password Input -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest pl-xs" for="password">Password</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-md text-outline-variant pointer-events-none">lock</span>
+<input class="w-full bg-surface border rounded-lg py-md pl-2xl pr-[48px] font-body-lg text-body-lg text-on-surface placeholder:text-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all border-error" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+<!-- Show/Hide Toggle -->
+<button aria-label="Toggle password visibility" class="absolute right-md text-outline-variant hover:text-primary transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined">visibility_off</span>
+</button>
+</div>
+</div>
+<!-- Actions Row -->
+<div class="flex justify-between items-center mt-xs">
+<div class="flex items-center gap-xs">
+<input class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary focus:ring-offset-surface cursor-pointer" id="remember" type="checkbox"/>
+<label class="font-body-md text-body-md text-on-surface-variant cursor-pointer" for="remember">Remember me</label>
+</div>
+<a class="font-body-md text-body-md text-primary font-semibold hover:text-surface-tint transition-colors" href="#">Forgot Password?</a>
+</div>
+<!-- Primary Login Button -->
+<button class="w-full bg-primary text-on-primary font-h3 text-h3 py-[14px] rounded-lg mt-sm ambient-shadow hover:bg-surface-tint active:scale-[0.98] transition-all flex items-center justify-center gap-sm" type="submit">
+                    Login
+                    <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</form>
+</section>
+<!-- Footer Links -->
+<footer class="flex flex-col items-center justify-center gap-md pb-2xl">
+<p class="font-body-md text-body-md text-on-surface-variant text-center">
+                Don't have an account? <br class="sm:hidden"/>
+<a class="text-primary font-semibold hover:text-surface-tint transition-colors ml-xs" href="#">Sign Up</a>
+</p>
+</footer>
+</main>
+</body></html>

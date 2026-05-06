@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FitTrack Pro - Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Lexend:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#00497d",
+                        "surface-container-highest": "#dfe2ea",
+                        "on-background": "#181c22",
+                        "on-tertiary-fixed": "#2e1500",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb77b",
+                        "on-secondary-container": "#653900",
+                        "on-tertiary-fixed-variant": "#6d3900",
+                        "on-primary-fixed": "#001d36",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#d7dae2",
+                        "surface-tint": "#0061a4",
+                        "on-secondary-fixed": "#2c1600",
+                        "secondary-container": "#ff9800",
+                        "primary-fixed": "#d1e4ff",
+                        "surface-container-low": "#f1f3fc",
+                        "secondary": "#8b5000",
+                        "inverse-on-surface": "#eef1f9",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "background": "#f8f9ff",
+                        "on-secondary-fixed-variant": "#693c00",
+                        "on-tertiary-container": "#452200",
+                        "surface-container": "#ebeef6",
+                        "surface-bright": "#f8f9ff",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#bfc7d4",
+                        "secondary-fixed": "#ffdcbe",
+                        "tertiary": "#904d00",
+                        "surface-variant": "#dfe2ea",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb870",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#ffdcc2",
+                        "inverse-primary": "#9ecaff",
+                        "on-surface": "#181c22",
+                        "on-surface-variant": "#404752",
+                        "primary-fixed-dim": "#9ecaff",
+                        "primary-container": "#2196f3",
+                        "primary": "#0061a4",
+                        "inverse-surface": "#2d3137",
+                        "tertiary-container": "#db7900",
+                        "on-primary-container": "#002c4f",
+                        "surface": "#f8f9ff",
+                        "surface-container-high": "#e5e8f0",
+                        "error": "#ba1a1a",
+                        "outline": "#707883"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "2xl": "48px",
+                        "md": "16px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "h1": ["Lexend"],
+                        "label-caps": ["Inter"],
+                        "h3": ["Lexend"],
+                        "data-display": ["Lexend"],
+                        "h2": ["Lexend"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "h1": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h3": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "data-display": ["48px", { "lineHeight": "48px", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "h2": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-lg antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<div class="mx-auto max-w-[375px] w-full min-h-screen bg-background relative flex flex-col shadow-2xl">
+<header class="flex justify-between items-center px-lg py-md w-full sticky top-0 bg-background z-20">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low active:scale-95 transition-all text-on-surface">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-h3 text-h3 text-on-surface flex-1 text-center pr-10">Settings</h1>
+</header>
+<main class="flex-1 overflow-y-auto pb-2xl pt-sm">
+<h2 class="font-label-caps text-label-caps text-outline px-lg mb-sm uppercase tracking-wider">Account</h2>
+<div class="bg-surface-container-lowest mx-lg rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.05)] flex flex-col overflow-hidden mb-lg border border-surface-container-low">
+<div class="flex items-center px-md py-md cursor-pointer hover:bg-surface-container-low transition-colors border-b border-surface-container">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+<span class="font-body-lg text-body-lg text-on-surface ml-md flex-1">Profile</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+<div class="flex items-center px-md py-md cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">notifications</span>
+</div>
+<span class="font-body-lg text-body-lg text-on-surface ml-md flex-1">Notifications</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</div>
+<h2 class="font-label-caps text-label-caps text-outline px-lg mb-sm uppercase tracking-wider">Preferences</h2>
+<div class="bg-surface-container-lowest mx-lg rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.05)] flex flex-col overflow-hidden mb-lg border border-surface-container-low">
+<div class="flex items-center px-md py-md cursor-pointer hover:bg-surface-container-low transition-colors border-b border-surface-container">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">palette</span>
+</div>
+<span class="font-body-lg text-body-lg text-on-surface ml-md flex-1">Appearance</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+<div class="flex items-center px-md py-md cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">straighten</span>
+</div>
+<span class="font-body-lg text-body-lg text-on-surface ml-md flex-1">Units</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</div>
+<h2 class="font-label-caps text-label-caps text-outline px-lg mb-sm uppercase tracking-wider">General</h2>
+<div class="bg-surface-container-lowest mx-lg rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.05)] flex flex-col overflow-hidden mb-xl border border-surface-container-low">
+<div class="flex items-center px-md py-md cursor-pointer hover:bg-surface-container-low transition-colors border-b border-surface-container">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">lock</span>
+</div>
+<span class="font-body-lg text-body-lg text-on-surface ml-md flex-1">Privacy</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+<div class="flex items-center px-md py-md cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">info</span>
+</div>
+<span class="font-body-lg text-body-lg text-on-surface ml-md flex-1">About</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</div>
+<div class="mx-lg mb-2xl">
+<div class="bg-surface-container-lowest rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.05)] flex flex-col overflow-hidden border border-error-container">
+<div class="flex items-center px-md py-md cursor-pointer hover:bg-error-container transition-colors group">
+<div class="w-10 h-10 rounded-full bg-error/10 group-hover:bg-transparent flex items-center justify-center text-error transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">logout</span>
+</div>
+<span class="font-body-lg text-body-lg text-error group-hover:text-on-error-container ml-md flex-1 font-semibold transition-colors">Logout</span>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
